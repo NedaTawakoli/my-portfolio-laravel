@@ -12,4 +12,11 @@ class MySelfController extends Controller
        $myself = mySelf::all();
        return $myself;
     }
+    public function create(Request $request){
+     $request->validate([
+        "name"=>"required|min:3|max:20|string",
+        "lastName"=>"required|min:5|string",
+        ""
+     ]);
+    }
 }

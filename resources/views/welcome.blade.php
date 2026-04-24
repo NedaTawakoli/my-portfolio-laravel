@@ -70,7 +70,7 @@
                         <h1 class="text-4xl mx-16 ">HTML</h1>
                         <div class="bg-gray-100 w-[60%] rounded-xl h-[3vh] mt-4 mx-9">
 
-                            <h2 class="border w-[90%] rounded-xl p-2 bg-gray-200"></h2>
+                            <h2 class="border w-[87%] rounded-xl p-2 bg-gray-200"></h2>
                         </div>
                         <h2 class="text-4xl">80%</h2>
                     </div>
@@ -82,11 +82,19 @@
                         </div>
                         <h2 class="text-4xl">70%</h2>
                     </div>
+                            <div class="w-full flex gap-3 text-gray-400 pb-3 text-center border-b ">
+                        <h1 class="text-4xl mx-10 ">LARAVEL</h1>
+                        <div class="bg-gray-100 w-[60%] rounded-xl h-[3vh] mt-4 mx-9">
+
+                            <h2 class="border w-[95%] rounded-xl p-2 bg-gray-200"></h2>
+                        </div>
+                        <h2 class="text-4xl">95%</h2>
+                    </div>
                     <div class="w-full flex gap-3 text-gray-400 pb-3 text-center border-b ">
                         <h1 class="text-4xl mx-11 ">CODING</h1>
                         <div class="bg-gray-100 w-[60%] rounded-xl h-[3vh] mt-4 mx-9">
 
-                            <h2 class="border w-[95%] rounded-xl p-2 bg-gray-200"></h2>
+                            <h2 class="border w-[90%] rounded-xl p-2 bg-gray-200"></h2>
                         </div>
                         <h2 class="text-4xl">90%</h2>
                     </div>
@@ -177,11 +185,11 @@
                         <div class="w-[40%] flex flex-col border ">
                         <h1 class="text-3xl text-gray-400 text-center my-3">Send Message</h1>
                         <form action="" method="post" class="space-y-3 h-[45vh] text-center">
-                            <input class="border w-[80%] rounded-md border-gray-300" type="text">
-                            <input class="border w-[80%] rounded-md border-gray-300" type="text">
-                            <input class="border w-[80%] rounded-md border-gray-300" type="text">
-                            <input class="border w-[80%] rounded-md border-gray-300" type="text">
-                            <button class="p-4 bg-gray-200 w-[30%] text-white ml-[16pc] rounded-md mt-11">Send</button>
+                            <input class="border w-[80%] rounded-md border-gray-300" placeholder="Name" type="text">
+                            <input class="border w-[80%] rounded-md border-gray-300" placeholder="Last Name" type="text">
+                            <input class="border w-[80%] rounded-md border-gray-300" placeholder="Email" type="text">
+                            <input class="border py-2 w-[80%] rounded-md border-gray-300" placeholder="Image" type="file" accept="image/*">
+                            <button class="p-3 bg-gray-200 w-[30%] text-white ml-[16pc] rounded-md mt-11">Send</button>
                         </form>
                     </div>
                     </div>
